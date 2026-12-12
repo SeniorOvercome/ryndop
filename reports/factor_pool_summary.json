@@ -1,0 +1,28 @@
+{
+  "oos_mean_rankic": 0.07367339142492862,
+  "oos_std_rankic": 0.14712945396818544,
+  "oos_icir": 0.5007385634752604,
+  "oos_t_stat": 10.913343976611936,
+  "oos_p_val": 6.868026310280806e-25,
+  "oos_n_days": 475,
+  "n_factors": 12,
+  "n_trials": 3840,
+  "dsr_prob": 0.9999999999975393,
+  "dsr": {
+    "observed_sr": 0.5007385634752604,
+    "annualized_sr": 7.948978264891619,
+    "sr_0": 0.16626751615324928,
+    "annualized_sr_0": 2.6394149930994737,
+    "sr_se": 0.04841916476915832,
+    "skewness": 0.15432391769317974,
+    "kurtosis": 4.00757058083244,
+    "dsr_z": 6.907823563595627,
+    "dsr_prob": 0.9999999999975393,
+    "n_obs": 475,
+    "n_trials": 3840
+  },
+  "data_range": "2024-01-02..2025-12-31",
+  "git_commit": "2f4ca0a",
+  "config_hash": "f89cfe8de11f",
+  "provisional": false
+}
